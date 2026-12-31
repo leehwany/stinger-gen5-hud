@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img" aria-label="Synthetic navigation replay">
+<rect width="720" height="260" rx="20" fill="#0a1725"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#9cb6cc">
+<text x="360" y="40" letter-spacing="4" font-size="14">GEN5   /   SYNTHETIC REPLAY</text>
+<g opacity="1"><animate attributeName="opacity" calcMode="discrete" dur="8s" repeatCount="indefinite" keyTimes="0;0.25;0.5;0.75;1" values="1;0;0;0;1"/><text x="218" y="161" font-size="102" fill="#58efd4">↰</text><text x="426" y="157" font-size="76" font-weight="bold" fill="white">30 m</text><text x="360" y="222" font-size="17" letter-spacing="3">01   LEFT</text></g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="8s" repeatCount="indefinite" keyTimes="0;0.25;0.5;0.75;1" values="0;1;0;0;0"/><text x="218" y="161" font-size="102" fill="#58efd4">↱</text><text x="426" y="157" font-size="76" font-weight="bold" fill="white">—</text><text x="360" y="222" font-size="17" letter-spacing="3">02   WAIT FOR DISTANCE</text></g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="8s" repeatCount="indefinite" keyTimes="0;0.25;0.5;0.75;1" values="0;0;1;0;0"/><text x="218" y="161" font-size="102" fill="#58efd4">↱</text><text x="426" y="157" font-size="76" font-weight="bold" fill="white">300 m</text><text x="360" y="222" font-size="17" letter-spacing="3">02   RIGHT</text></g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="8s" repeatCount="indefinite" keyTimes="0;0.25;0.5;0.75;1" values="0;0;0;1;0"/><text x="218" y="161" font-size="102" fill="#58efd4"></text><text x="426" y="157" font-size="76" font-weight="bold" fill="white"></text><text x="360" y="222" font-size="17" letter-spacing="3">GUIDANCE ENDED</text></g>
+</g></svg>
